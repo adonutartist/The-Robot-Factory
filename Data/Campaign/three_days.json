@@ -1,0 +1,157 @@
+{
+  "total_days": 4,
+  "start_minute": 480,
+  "closing_minute": 720,
+  "game_minutes_per_second": 2.0,
+  "starting_money": 0,
+  "reward_per_correct": 5,
+  "daily_rent": 20,
+  "days": [
+	{
+	  "opening": [
+        "My first shift starts today. I need to head to the office."
+	  ],
+	  "opening_debt": [
+        "Day 1. After paying rent, I owe $ {debt}. I'll have to work harder today."
+	  ],
+	  "boss": [
+		"Welcome to day 1. Inspect each part and answer whether it's good or bad.",
+		"Each correct call pays you $ {reward}. Two correct calls approve the model; two mistakes reject it.",
+        "The office closes at 12:00. Afterward, go home and rest."
+	  ],
+	  "after_work": [
+        "Tomorrow is another day. I should go get some rest."
+	  ],
+	  "return_home": [
+		"Those robots are talking to me… Why are they talking to me? What the hell is going on here?",
+        "I'd better get some sleep."
+	  ]
+	},
+	{
+	  "opening": [
+        "Day 2 begins. I have $ {money}. Time to get back to work."
+	  ],
+	  "opening_debt": [
+        "Day 2. After paying rent, I owe $ {debt}. I'll have to work harder today."
+	  ],
+	  "boss": [
+		"Today you'll be working in lab 2. Lab 1 is closed.",
+		"From central control, approve the models that don't move and discard the ones that do.",
+		"Each correct decision pays $ {reward}. Pay no attention to what they say.",
+        "The shift ends at 12:00 noon. Afterward, you can go home and sleep."
+	  ],
+	  "after_work": [
+        "Tomorrow is another day. I should go get some rest."
+	  ],
+	  "return_home": [
+		"Those voices again. They all claim to be fine… What if I'm discarding the ones telling the truth?",
+        "I don't want to think about it anymore. I need to sleep."
+	  ]
+	},
+	{
+	  "opening": [
+        "Day 3 begins. I have $ {money}. Time to get back to work."
+	  ],
+	  "opening_debt": [
+        "Day 3. After paying rent, I owe $ {debt}. I'll have to work harder today."
+	  ],
+	  "boss": [
+		"You're assigned to lab 3 today. Walk the floor and decide the fate of each robot.",
+		"Approach each unit: press 1 to approve it or 2 to destroy it. Each decision pays $ {reward}.",
+		"Some units will try to talk to you. Don't let them distract you.",
+        "The shift ends at 12:00. Afterward, return to your room."
+	  ],
+	  "after_work": [
+        "Tomorrow is another day. I should go get some rest."
+	  ],
+	  "return_home": [
+		"Those voices... They followed me all the way here.",
+        "Why is everything so dark? I don't like that red light."
+	  ]
+	},
+	{
+	  "opening": [
+		"It's impossible. I can't pay anymore.",
+        "I have to go to the office. I need to talk to the boss."
+	  ],
+	  "opening_debt": [
+		"It's impossible. I can't pay anymore.",
+        "I have to go to the office. I need to talk to the boss."
+	  ],
+	  "boss": [
+		"Thank you for listening to me. You never listened to those stupid robots.",
+		"Every part you inspected, every unit you discarded... it all ended up here.",
+		"Now my transformation is complete.",
+        "You've been an exemplary employee. Come closer. I have something for you."
+	  ]
+	}
+  ],
+  "closing": [
+    "It's 12:00 already. The office is closed. I need to leave and head home."
+  ],
+  "ending_paid": [
+    "I finished my three days of work. I managed to pay off my bills."
+  ],
+  "ending_debt": [
+    "I finished my three days of work, but I still owe $ {debt}. I'll have to find another way to get by."
+  ],
+  "discard_threshold": 3,
+  "late_robot_dialogue": [
+	"Hey, why did you discard me? Am I not useful enough?",
+    "You should check me again tomorrow. But this time, avoid discarding as many as you can."
+  ],
+  "part_pleas": {
+	"head": [
+	  "My head is in good condition. You can trust me.",
+      "My sensors are working perfectly. Please, don't discard me."
+	],
+	"chest": [
+	  "My core is stable. I'm in good shape, I promise.",
+      "My structure is sound. I can still be useful."
+	],
+	"limbs": [
+	  "I can move without any issues. My joints are fine.",
+      "These limbs are good. You don't need to replace them."
+	]
+  },
+  "office_arrival": [
+    "That must be my workstation."
+  ],
+  "room_computer_dialogue": [
+	"This new job has to help me get out of debt.",
+    "I can't look for any more jobs."
+  ],
+  "rent_announcement": "TODAY'S RENT",
+  "inspection_rules": {
+	"head": "Sensors and casing intact. No cracks, broken lenses, or exposed connections.",
+	"chest": "Protected core and complete structure. No leaks, fractures, or exposed wiring.",
+	"limbs": "Joints and parts complete. No breaks, missing parts, or loose connections."
+  },
+  "day_2_late_robot_dialogue": [
+    "You're starting to upset me. Be careful tomorrow, or you'll pay the consequences."
+  ],
+  "day_3_robot_pleas": [
+	"Please, help me.",
+	"I don't want to die.",
+	"I can still be useful.",
+    "Don't destroy me."
+  ],
+  "day_3_accusations": [
+	"Murderer.",
+	"Trash.",
+	"Monster.",
+	"Coward.",
+    "You destroyed us."
+  ],
+  "day_1_late_robot_dialogue": [
+	"Hey. I need you to listen to me. Not all of us here are just simple parts.",
+    "Look closely at us again tomorrow. Please, be careful with what you decide."
+  ],
+  "bed_too_early": [
+    "I can't sleep yet. My shift ends at 12:00."
+  ],
+  "final_day_rent": 6666,
+  "bed_final_day": [
+    "I can't sleep. I have to talk to the boss."
+  ]
+}

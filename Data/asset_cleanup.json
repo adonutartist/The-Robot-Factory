@@ -1,0 +1,13 @@
+{
+  "deleted_files": 31861,
+  "source_bytes_removed": 47172728,
+  "kept": "Asssets/General Assets/NewUI/Selected (UI used and variants for reuse; license and readme Neosleek)",
+  "removed_by_pack": {
+	"Asssets/General Assets/AdventureUI/AdventureUI": 145,
+	"Asssets/General Assets/HealthBars 1.1/HealthBars": 149,
+	"Asssets/General Assets/MagicalUI 1.1/MagicalUI": 126,
+	"Asssets/General Assets/NewUI/Super Pixel Sci-Fi UI - Neosleek.zip": 1,
+	"Asssets/General Assets/NewUI/Super Pixel Sci-Fi UI - Neosleek": 30924,
+	"Asssets/General Assets/Pixelwood Valley UI Expansion 1.0.1/Sprites": 516
+  }
+}
